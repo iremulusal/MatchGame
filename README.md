@@ -1,8 +1,6 @@
 # Match Game
 
-A classic Match-3 puzzle game built with Unity, inspired by popular titles like Royal Match and Toon Blast.
-
-![Match Game Screenshot](screenshot.png)
+A classic Match-3 puzzle game built with Unity, inspired by popular titles.
 
 ## Features
 
