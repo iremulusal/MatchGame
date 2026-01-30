@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3318f639a21d4d8fbf7b4dd302bc677, type: 3}
+  m_Name: BluePiece
+  m_EditorClassIdentifier: 
+  pieceName: BluePiece
+  typeIndex: 0
+  sprite: {fileID: 21300000, guid: 1953d991767254be98e40bdf06274a7b, type: 3}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 0}
+  matchEffect: {fileID: 0}
+  matchSound: {fileID: 0}
+  baseScore: 10
+  bonusScore: 5
